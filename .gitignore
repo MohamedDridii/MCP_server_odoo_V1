@@ -1,0 +1,12 @@
+
+# Ignorer tout sauf les fichiers explicitement dé-signoreés ci-dessous
+*
+
+# Conserver `.gitignore` lui-même
+!.gitignore
+
+# Autoriser uniquement ces fichiers au niveau racine
+!main.py
+!server.py
+
+# (Les règles ci-dessus remplacent les anciennes règles.)
